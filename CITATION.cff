@@ -8,6 +8,7 @@ authors:
 license: CC-BY-4.0
 url: "https://finwire.pl/indeksy"
 repository-code: "https://github.com/finwire-pl/data"
+doi: "10.5281/zenodo.25051700"
 abstract: "CSV history of 134 finwire.pl indices (finwire_*) and finwire.pl estimates for Poland."
 keywords:
   - "Poland"

@@ -5,6 +5,7 @@
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-orange)](https://creativecommons.org/licenses/by/4.0/)
 [![Data Package](https://img.shields.io/badge/Frictionless-Data%20Package-3b82f6)](datapackage.json)
 [![API](https://img.shields.io/badge/API-public--api.finwire.pl-22c55e)](https://public-api.finwire.pl)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25051700.svg)](https://doi.org/10.5281/zenodo.25051700)
 
 - **Catalog:** [`indices.csv`](indices.csv) - one row per index with names, unit, period type, method version, history range, finwire.pl page and sources
 - **History:** `indices/<id>.csv` - `period`, `value`, `method_version`
@@ -51,6 +52,7 @@
 - Online, link to the index page on finwire.pl (`page_url` in `indices.csv`), not only to this repository.
 - In a thesis or paper, add the reading period from the `period` column and the access date.
 - A value computed with a different method has a higher number in the `method_version` column.
+- To cite the dataset as a whole, use the DOI [10.5281/zenodo.25051700](https://doi.org/10.5281/zenodo.25051700) (all versions; each quarterly release has its own version DOI on Zenodo).
 
 ---
 
@@ -193,7 +195,7 @@ Index pages on finwire.pl are in Polish; each has the latest reading, a chart, t
 | [finwire Polish Household Income vs EU](https://finwire.pl/zarobki/europa) | [`finwire_eu_household_income_gap.csv`](indices/finwire_eu_household_income_gap.csv) | % of EU | year | 2011 - 2025 |
 | [finwire Polish Tax Wedge vs OECD](https://finwire.pl/zarobki/europa) | [`finwire_oecd_tax_wedge_gap.csv`](indices/finwire_oecd_tax_wedge_gap.csv) | pp | year | 2000 - 2025 |
 | [finwire Polish Wage vs EU Average](https://finwire.pl/zarobki/europa) | [`finwire_eu_net_wage_gap.csv`](indices/finwire_eu_net_wage_gap.csv) | % of EU average | year | 2013 - 2025 |
-| [finwire Power Price Index](https://finwire.pl/ceny-pradu-jutro) | [`finwire_power_price_index.csv`](indices/finwire_power_price_index.csv) | PLN/MWh | day | 2024-07-01 - 2026-12-10 |
+| [finwire Power Price Index](https://finwire.pl/ceny-pradu-jutro) | [`finwire_power_price_index.csv`](indices/finwire_power_price_index.csv) | PLN/MWh | day | 2024-07-01 - 2026-12-11 |
 | [finwire Prosumer Gap](https://finwire.pl/rcem) | [`finwire_prosumer_gap.csv`](indices/finwire_prosumer_gap.csv) | % of the grid price per kWh | month | 2022-06 - 2026-10 |
 | [finwire Quarters Without Recession](https://finwire.pl/pkb) | [`finwire_quarters_without_recession.csv`](indices/finwire_quarters_without_recession.csv) | quarters | quarter | 2001-Q2 - 2026-Q3 |
 | [finwire Shopping Basket](https://finwire.pl/ceny-w-sklepach) | [`finwire_shopping_basket_index.csv`](indices/finwire_shopping_basket_index.csv) | PLN | month | 2018-01 - 2026-10 |
