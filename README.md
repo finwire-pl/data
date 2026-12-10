@@ -136,7 +136,7 @@ W tekście online podaj link do strony indeksu na finwire.pl, nie tylko do repoz
 | [Klin podatkowy w Polsce wobec OECD finwire](https://finwire.pl/zarobki/europa) | [`finwire_oecd_tax_wedge_gap.csv`](indeksy/finwire_oecd_tax_wedge_gap.csv) | pkt proc. | rok | 2000 - 2025 |
 | [Koszt 100 km finwire](https://finwire.pl/koszt-auta) | [`finwire_car_cost_100km.csv`](indeksy/finwire_car_cost_100km.csv) | zł/100 km | dzień | 2025-11-05 - 2026-12-10 |
 | [Koszyk zakupowy finwire](https://finwire.pl/ceny-w-sklepach) | [`finwire_shopping_basket_index.csv`](indeksy/finwire_shopping_basket_index.csv) | zł | miesiąc | 2018-01 - 2026-10 |
-| [Kurs euro na tle roku finwire](https://finwire.pl/prognoza-kursu-euro) | [`finwire_eur_12m_percentile.csv`](indeksy/finwire_eur_12m_percentile.csv) | % | dzień | 2002-02-27 - 2026-12-09 |
+| [Kurs euro na tle roku finwire](https://finwire.pl/prognoza-kursu-euro) | [`finwire_eur_12m_percentile.csv`](indeksy/finwire_eur_12m_percentile.csv) | % | dzień | 2002-02-27 - 2026-12-10 |
 | [Licznik długu USA finwire](https://finwire.pl/gospodarka-usa) | [`finwire_us_debt_per_second.csv`](indeksy/finwire_us_debt_per_second.csv) | USD/s | dzień | 2011-01-31 - 2026-12-08 |
 | [Licznik doganiania UE finwire](https://finwire.pl/pkb-per-capita) | [`finwire_eu_convergence_years.csv`](indeksy/finwire_eu_convergence_years.csv) | lat | rok | 2005 - 2025 |
 | [Licznik kwartałów bez recesji finwire](https://finwire.pl/pkb) | [`finwire_quarters_without_recession.csv`](indeksy/finwire_quarters_without_recession.csv) | kwartałów | kwartał | 2001-Q2 - 2026-Q3 |
