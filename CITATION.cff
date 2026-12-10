@@ -1,21 +1,20 @@
 cff-version: 1.2.0
-message: "Cytując dane, linkuj do strony indeksu na finwire.pl (kolumna page_url w indeksy.csv). When citing, link to the index page on finwire.pl."
+message: "When citing, link to the index page on finwire.pl (column page_url in indices.csv)."
 type: dataset
-title: "Indeksy i szacunki finwire.pl"
+title: "finwire.pl indices and estimates"
 authors:
-  - name: "Redakcja finwire.pl"
+  - name: "finwire.pl"
     website: "https://finwire.pl"
 license: CC-BY-4.0
 url: "https://finwire.pl/indeksy"
 repository-code: "https://github.com/finwire-pl/data"
-abstract: "Historia 134 indeksów finwire (finwire_*) i szacunków redakcji finwire.pl w plikach CSV. CSV history of finwire.pl indices and estimates."
+abstract: "CSV history of 134 finwire.pl indices (finwire_*) and finwire.pl estimates for Poland."
 keywords:
   - "finwire"
-  - "Polska"
   - "Poland"
-  - "indeksy"
-  - "indices"
-  - "szacunki"
-  - "estimates"
-  - "dane finansowe"
   - "financial data"
+  - "economic indicators"
+  - "indices"
+  - "estimates"
+  - "open data"
+  - "CSV"
