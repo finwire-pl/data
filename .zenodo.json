@@ -1,0 +1,31 @@
+{
+  "upload_type": "dataset",
+  "title": "finwire.pl indices and estimates",
+  "description": "CSV history of 134 finwire.pl indices (finwire_*) and finwire.pl estimates for Poland. Includes 18 forecasts and model estimates and estimates of next-year statutory limits and rates. One file per index, a catalog with English and Polish names, a data dictionary and a Frictionless Data Package descriptor. Quarterly snapshot of https://github.com/finwire-pl/data. Index pages, methodology and sources: https://finwire.pl/indeksy.",
+  "creators": [
+    {
+      "name": "finwire.pl",
+      "affiliation": "finwire.pl"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Poland",
+    "finance",
+    "economics",
+    "open data",
+    "statistics",
+    "indices",
+    "estimates",
+    "finwire"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://finwire.pl/indeksy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
+}

@@ -38,6 +38,7 @@
 | [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) | data dictionary: columns, units and periods of every file |
 | [`datapackage.json`](datapackage.json) | machine-readable description in the Frictionless Data Package format |
 | [`CITATION.cff`](CITATION.cff) | citation metadata ("Cite this repository" button) |
+| [`.zenodo.json`](.zenodo.json) | archive metadata for Zenodo: each quarterly release (`vYYYY.MM`) is archived with a DOI |
 
 ---
 
