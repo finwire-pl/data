@@ -72,6 +72,7 @@ History of one index, ascending by period.
 | [`finwire_account_cost_index.csv`](indices/finwire_account_cost_index.csv) | [finwire Current Account Cost](https://finwire.pl/rankingi/konta-osobiste) | PLN | month | [v1](https://finwire.pl/rankingi/konta-osobiste#koszt-konta) |
 | [`finwire_agri_profitability.csv`](indices/finwire_agri_profitability.csv) | [finwire Farm Profitability Index](https://finwire.pl/oplacalnosc-rolnictwa) | pts (100 = 10-year average) | month | [v1](https://finwire.pl/oplacalnosc-rolnictwa#metodologia) |
 | [`finwire_average_pole.csv`](indices/finwire_average_pole.csv) | [finwire Average Pole](https://finwire.pl/przecietny-polak) | % of net pay | month | [v1](https://finwire.pl/przecietny-polak#metoda) |
+| [`finwire_bailiff_sale_to_deeds.csv`](indices/finwire_bailiff_sale_to_deeds.csv) | [finwire Bailiff Flat Auction Index](https://finwire.pl/okazje-nieruchomosci/licytacje) | % | month | [v1](https://finwire.pl/okazje-nieruchomosci/licytacje#metoda) |
 | [`finwire_bank_interest_share.csv`](indices/finwire_bank_interest_share.csv) | [finwire Interest Share of Bank Income](https://finwire.pl/bank) | % | month | [v1](https://finwire.pl/bank#ile-zarabiaja-banki) |
 | [`finwire_bank_penalty_count.csv`](indices/finwire_bank_penalty_count.csv) | [finwire Penalty Counter](https://finwire.pl/indeksy) | penalties | month | [v1](https://finwire.pl/bank) |
 | [`finwire_bfg_guarantee_monitor.csv`](indices/finwire_bfg_guarantee_monitor.csv) | [finwire BFG Guarantee Counter](https://finwire.pl/indeksy) | institutions | day | [v1](https://finwire.pl/rankingi/lokaty#gwarancja-bfg) |
@@ -130,14 +131,19 @@ History of one index, ascending by period.
 | [`finwire_fuelcast_pb95_3m.csv`](indices/finwire_fuelcast_pb95_3m.csv) | [Finwire Fuelcast: 95 petrol in 3 months](https://finwire.pl/prognoza-cen-paliw) | PLN/l | day | [v2](https://finwire.pl/prognoza-cen-paliw#metoda) |
 | [`finwire_fund_flows_index.csv`](indices/finwire_fund_flows_index.csv) | [finwire Fund Flows Index](https://finwire.pl/fundusze-inwestycyjne) | % | month | [v1](https://finwire.pl/fundusze-inwestycyjne#metoda) |
 | [`finwire_fxcast_chf_3m.csv`](indices/finwire_fxcast_chf_3m.csv) | [Finwire FXcast: franc range in 3 months](https://finwire.pl/prognoza-kursu-franka) | % | day | [v1](https://finwire.pl/prognoza-kursu-franka#metoda) |
+| [`finwire_fxcast_czk_3m.csv`](indices/finwire_fxcast_czk_3m.csv) | [Finwire FXcast: Czech koruna range in 3 months](https://finwire.pl/prognoza-kursu-korony-czeskiej) | % | day | [v1](https://finwire.pl/prognoza-kursu-korony-czeskiej#metoda) |
 | [`finwire_fxcast_eur_3m.csv`](indices/finwire_fxcast_eur_3m.csv) | [Finwire FXcast: euro range in 3 months](https://finwire.pl/prognoza-kursu-euro) | % | day | [v1](https://finwire.pl/prognoza-kursu-euro#metoda) |
 | [`finwire_fxcast_gbp_3m.csv`](indices/finwire_fxcast_gbp_3m.csv) | [Finwire FXcast: pound range in 3 months](https://finwire.pl/prognoza-kursu-funta) | % | day | [v1](https://finwire.pl/prognoza-kursu-funta#metoda) |
+| [`finwire_fxcast_huf_3m.csv`](indices/finwire_fxcast_huf_3m.csv) | [Finwire FXcast: Hungarian forint range in 3 months](https://finwire.pl/prognoza-kursu-forinta) | % | day | [v1](https://finwire.pl/prognoza-kursu-forinta#metoda) |
+| [`finwire_fxcast_jpy_3m.csv`](indices/finwire_fxcast_jpy_3m.csv) | [Finwire FXcast: Japanese yen range in 3 months](https://finwire.pl/prognoza-kursu-jena) | % | day | [v1](https://finwire.pl/prognoza-kursu-jena#metoda) |
 | [`finwire_fxcast_nok_3m.csv`](indices/finwire_fxcast_nok_3m.csv) | [Finwire FXcast: Norwegian krone range in 3 months](https://finwire.pl/prognoza-kursu-korony-norweskiej) | % | day | [v1](https://finwire.pl/prognoza-kursu-korony-norweskiej#metoda) |
+| [`finwire_fxcast_sek_3m.csv`](indices/finwire_fxcast_sek_3m.csv) | [Finwire FXcast: Swedish krone range in 3 months](https://finwire.pl/prognoza-kursu-korony-szwedzkiej) | % | day | [v1](https://finwire.pl/prognoza-kursu-korony-szwedzkiej#metoda) |
 | [`finwire_fxcast_usd_3m.csv`](indices/finwire_fxcast_usd_3m.csv) | [Finwire FXcast: dollar range in 3 months](https://finwire.pl/prognoza-kursu-dolara) | % | day | [v1](https://finwire.pl/prognoza-kursu-dolara#metoda) |
 | [`finwire_gas_region_spread.csv`](indices/finwire_gas_region_spread.csv) | [finwire Gas Price Regional Spread](https://finwire.pl/ceny-gazu) | PLN/kWh | year | [v1](https://finwire.pl/ceny-gazu#rok-po-roku) |
 | [`finwire_gmina_spending_per_capita.csv`](indices/finwire_gmina_spending_per_capita.csv) | [finwire Municipal Spending per Resident](https://finwire.pl/budzet-gminy) | PLN per resident | year | [v1](https://finwire.pl/budzet-gminy#metoda) |
 | [`finwire_gold_avg_change.csv`](indices/finwire_gold_avg_change.csv) | [finwire Gold Average Price Change](https://finwire.pl/zloto) | % | year | [v1](https://finwire.pl/zloto#rok-po-roku) |
 | [`finwire_gold_silver_ratio.csv`](indices/finwire_gold_silver_ratio.csv) | [finwire Gold to Silver Ratio](https://finwire.pl/srebro) | ounces of silver per ounce of gold | month | [v1](https://finwire.pl/srebro#metodologia) |
+| [`finwire_goldcast_3m.csv`](indices/finwire_goldcast_3m.csv) | [Finwire Goldcast: price of 1 g of gold in 3 months](https://finwire.pl/prognoza-ceny-zlota) | PLN | day | [v1](https://finwire.pl/prognoza-ceny-zlota#metoda) |
 | [`finwire_health_contribution_forecast.csv`](indices/finwire_health_contribution_forecast.csv) | [finwire Health Contribution Forecast](https://finwire.pl/ubezpieczenie-zdrowotne) | PLN | quarter | [v1](https://finwire.pl/ubezpieczenie-zdrowotne#predykcja) |
 | [`finwire_heat_price.csv`](indices/finwire_heat_price.csv) | [finwire Heat Price](https://finwire.pl/indeksy/cena-ciepla) | PLN/kWh | day | [v1](https://finwire.pl/indeksy/cena-ciepla#metoda) |
 | [`finwire_heating_season_cost.csv`](indices/finwire_heating_season_cost.csv) | [finwire Heating Season Cost](https://finwire.pl/sezon-grzewczy) | PLN per season | day | [v1](https://finwire.pl/sezon-grzewczy#koszt-sezonu) |
@@ -184,6 +190,7 @@ History of one index, ascending by period.
 | [`finwire_property_tax_cap.csv`](indices/finwire_property_tax_cap.csv) | [finwire Residential Property Tax Cap](https://finwire.pl/kalkulatory/podatek-od-nieruchomosci#przyszly-rok) | PLN/m² | year | [v1](https://finwire.pl/kalkulatory/podatek-od-nieruchomosci#przyszly-rok-metoda) |
 | [`finwire_prosumer_gap.csv`](indices/finwire_prosumer_gap.csv) | [finwire Prosumer Gap](https://finwire.pl/rcem) | % of the grid price per kWh | month | [v1](https://finwire.pl/rcem#metoda) |
 | [`finwire_public_debt_per_capita.csv`](indices/finwire_public_debt_per_capita.csv) | [finwire Debt per Person](https://finwire.pl/dlug-publiczny) | PLN | month | [v1](https://finwire.pl/dlug-publiczny#metoda) |
+| [`finwire_public_tender_to_deeds.csv`](indices/finwire_public_tender_to_deeds.csv) | [finwire Public Flat Tender Index](https://finwire.pl/okazje-nieruchomosci/przetargi) | % | month | [v1](https://finwire.pl/okazje-nieruchomosci/przetargi#metoda) |
 | [`finwire_purchasing_power_barometer.csv`](indices/finwire_purchasing_power_barometer.csv) | [finwire Zloty Purchasing Power Barometer](https://finwire.pl/barometr-sily-nabywczej-zlotowki) | PLN | month | [v2](https://finwire.pl/barometr-sily-nabywczej-zlotowki#metodologia) |
 | [`finwire_quarters_without_recession.csv`](indices/finwire_quarters_without_recession.csv) | [finwire Quarters Without Recession](https://finwire.pl/pkb) | quarters | quarter | [v1](https://finwire.pl/pkb#metoda) |
 | [`finwire_rate_risk_gauge.csv`](indices/finwire_rate_risk_gauge.csv) | [finwire Payment Risk](https://finwire.pl/indeksy/ryzyko-raty) | % | day | [v1](https://finwire.pl/indeksy/ryzyko-raty#metoda) |
@@ -203,6 +210,7 @@ History of one index, ascending by period.
 | [`finwire_us_debt_per_second.csv`](indices/finwire_us_debt_per_second.csv) | [finwire US Debt Counter](https://finwire.pl/gospodarka-usa) | USD/s | day | [v1](https://finwire.pl/gospodarka-usa#licznik-dlugu-usa) |
 | [`finwire_us_real_wage_growth.csv`](indices/finwire_us_real_wage_growth.csv) | [finwire US Real Wages](https://finwire.pl/gospodarka-usa) | pp | month | [v1](https://finwire.pl/gospodarka-usa#realne-place-w-usa) |
 | [`finwire_waste_fee_pl.csv`](indices/finwire_waste_fee_pl.csv) | [finwire Waste Fee](https://finwire.pl/kalkulatory/oplata-za-smieci) | PLN per person per month | year | [v1](https://finwire.pl/kalkulatory/oplata-za-smieci) |
+| [`finwire_zlomcast_copper.csv`](indices/finwire_zlomcast_copper.csv) | [Finwire Zlomcast: copper scrap import price](https://finwire.pl/cena-zlomu) | PLN | month | [v1](https://finwire.pl/cena-zlomu#metoda) |
 
 ## `estimates/next-year-limits.csv`
 

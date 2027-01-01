@@ -275,6 +275,44 @@
       }
     },
     {
+      "name": "finwire_bailiff_sale_to_deeds",
+      "path": "indices/finwire_bailiff_sale_to_deeds.csv",
+      "title": "finwire Bailiff Flat Auction Index",
+      "description": "Price of flats sold in bailiff and tax enforcement sales as a percentage of the price of similar flats sold on the free market. For each enforcement sale in the Real Estate Price Register we take the price per m² relative to the median price per m² of the nearest secondary-market deeds of similar floor area signed nearby before the sale; the index is the median of these ratios over the three months ending in the given month. The change is the difference in percentage points from the same month a year earlier.",
+      "homepage": "https://finwire.pl/okazje-nieruchomosci/licytacje",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Rejestr Cen Nieruchomości (GUGiK, geoportal.gov.pl)",
+          "path": "https://www.geoportal.gov.pl/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (month), format YYYY-MM"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
       "name": "finwire_bank_interest_share",
       "path": "indices/finwire_bank_interest_share.csv",
       "title": "finwire Interest Share of Bank Income",
@@ -2706,6 +2744,52 @@
       }
     },
     {
+      "name": "finwire_fxcast_czk_3m",
+      "path": "indices/finwire_fxcast_czk_3m.csv",
+      "title": "Finwire FXcast: Czech koruna range in 3 months",
+      "description": "How many percent the Czech koruna rate (NBP average) may change within 3 months: half the width of the interval within which the rate stayed in 8 out of 10 cases over the last 5 years. We calculate the interval every day with the new NBP table and freeze it to later settle accuracy. A finwire prediction, not a recommendation.",
+      "homepage": "https://finwire.pl/prognoza-kursu-korony-czeskiej",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        },
+        {
+          "title": "NBP, stopy procentowe",
+          "path": "https://nbp.pl/polityka-pieniezna/decyzje-rpp/podstawowe-stopy-procentowe-nbp/"
+        },
+        {
+          "title": "BIS, stopy procentowe banków centralnych",
+          "path": "https://data.bis.org/topics/CBPOL"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (day), format YYYY-MM-DD"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
       "name": "finwire_fxcast_eur_3m",
       "path": "indices/finwire_fxcast_eur_3m.csv",
       "title": "Finwire FXcast: euro range in 3 months",
@@ -2798,11 +2882,149 @@
       }
     },
     {
+      "name": "finwire_fxcast_huf_3m",
+      "path": "indices/finwire_fxcast_huf_3m.csv",
+      "title": "Finwire FXcast: Hungarian forint range in 3 months",
+      "description": "How many percent the Hungarian forint rate (NBP average) may change within 3 months: half the width of the interval within which the rate stayed in 8 out of 10 cases over the last 5 years. We calculate the interval every day with the new NBP table and freeze it to later settle accuracy. A finwire prediction, not a recommendation.",
+      "homepage": "https://finwire.pl/prognoza-kursu-forinta",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        },
+        {
+          "title": "NBP, stopy procentowe",
+          "path": "https://nbp.pl/polityka-pieniezna/decyzje-rpp/podstawowe-stopy-procentowe-nbp/"
+        },
+        {
+          "title": "BIS, stopy procentowe banków centralnych",
+          "path": "https://data.bis.org/topics/CBPOL"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (day), format YYYY-MM-DD"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "finwire_fxcast_jpy_3m",
+      "path": "indices/finwire_fxcast_jpy_3m.csv",
+      "title": "Finwire FXcast: Japanese yen range in 3 months",
+      "description": "How many percent the Japanese yen rate (NBP average) may change within 3 months: half the width of the interval within which the rate stayed in 8 out of 10 cases over the last 5 years. We calculate the interval every day with the new NBP table and freeze it to later settle accuracy. A finwire prediction, not a recommendation.",
+      "homepage": "https://finwire.pl/prognoza-kursu-jena",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        },
+        {
+          "title": "NBP, stopy procentowe",
+          "path": "https://nbp.pl/polityka-pieniezna/decyzje-rpp/podstawowe-stopy-procentowe-nbp/"
+        },
+        {
+          "title": "BIS, stopy procentowe banków centralnych",
+          "path": "https://data.bis.org/topics/CBPOL"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (day), format YYYY-MM-DD"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
       "name": "finwire_fxcast_nok_3m",
       "path": "indices/finwire_fxcast_nok_3m.csv",
       "title": "Finwire FXcast: Norwegian krone range in 3 months",
       "description": "How many percent the Norwegian krone rate (NBP average) may change within 3 months: half the width of the interval within which the rate stayed in 8 out of 10 cases over the last 5 years. We calculate the interval every day with the new NBP table and freeze it to later settle accuracy. A finwire prediction, not a recommendation.",
       "homepage": "https://finwire.pl/prognoza-kursu-korony-norweskiej",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        },
+        {
+          "title": "NBP, stopy procentowe",
+          "path": "https://nbp.pl/polityka-pieniezna/decyzje-rpp/podstawowe-stopy-procentowe-nbp/"
+        },
+        {
+          "title": "BIS, stopy procentowe banków centralnych",
+          "path": "https://data.bis.org/topics/CBPOL"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (day), format YYYY-MM-DD"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "finwire_fxcast_sek_3m",
+      "path": "indices/finwire_fxcast_sek_3m.csv",
+      "title": "Finwire FXcast: Swedish krone range in 3 months",
+      "description": "How many percent the Swedish krone rate (NBP average) may change within 3 months: half the width of the interval within which the rate stayed in 8 out of 10 cases over the last 5 years. We calculate the interval every day with the new NBP table and freeze it to later settle accuracy. A finwire prediction, not a recommendation.",
+      "homepage": "https://finwire.pl/prognoza-kursu-korony-szwedzkiej",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -3033,6 +3255,52 @@
             "name": "value",
             "type": "number",
             "description": "Value in ounces of silver per ounce of gold"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "finwire_goldcast_3m",
+      "path": "indices/finwire_goldcast_3m.csv",
+      "title": "Finwire Goldcast: price of 1 g of gold in 3 months",
+      "description": "Forecast of the price of 1 gram of gold (1000 fineness, NBP price) in Polish zloty in 3 months: the gold price in dollars per ounce (today's price or the forward price from the cost of carry, whichever was more accurate in the historical test) converted with the Finwire FXcast dollar rate forecast. We calculate the value every day with the new NBP price and freeze it to later settle accuracy; the interval is shown only for horizons that pass the accuracy threshold in a 10-year historical test. A finwire prediction, not a recommendation.",
+      "homepage": "https://finwire.pl/prognoza-ceny-zlota",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NBP, cena złota",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/cena-zlota/"
+        },
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        },
+        {
+          "title": "BIS, stopy procentowe banków centralnych",
+          "path": "https://data.bis.org/topics/CBPOL"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (day), format YYYY-MM-DD"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in PLN"
           },
           {
             "name": "method_version",
@@ -4965,6 +5233,44 @@
       }
     },
     {
+      "name": "finwire_public_tender_to_deeds",
+      "path": "indices/finwire_public_tender_to_deeds.csv",
+      "title": "finwire Public Flat Tender Index",
+      "description": "Price of flats sold in public tenders (municipalities, counties, the State Treasury and other sellers) as a percentage of the price of similar flats sold on the free market. For each tender sale in the Real Estate Price Register we take the price per m² relative to the median price per m² of the nearest secondary-market deeds of similar floor area signed nearby before the sale; the index is the median of these ratios over the three months ending in the given month. The change is the difference in percentage points from the same month a year earlier.",
+      "homepage": "https://finwire.pl/okazje-nieruchomosci/przetargi",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Rejestr Cen Nieruchomości (GUGiK, geoportal.gov.pl)",
+          "path": "https://www.geoportal.gov.pl/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (month), format YYYY-MM"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in %"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
       "name": "finwire_purchasing_power_barometer",
       "path": "indices/finwire_purchasing_power_barometer.csv",
       "title": "finwire Zloty Purchasing Power Barometer",
@@ -5729,6 +6035,52 @@
             "name": "value",
             "type": "number",
             "description": "Value in PLN per person per month"
+          },
+          {
+            "name": "method_version",
+            "type": "integer",
+            "description": "Method version"
+          }
+        ],
+        "primaryKey": [
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "finwire_zlomcast_copper",
+      "path": "indices/finwire_zlomcast_copper.csv",
+      "title": "Finwire Zlomcast: copper scrap import price",
+      "description": "Estimate of the average price of 1 kg of refined copper scrap imported to Poland for a month Eurostat has not published yet: the average ratio of the scrap price to the copper price over the last three published months times the newer World Bank copper price. It is a wholesale foreign trade price, not a scrapyard price list. The estimate is shown only when its error in the historical test is smaller than that of the last published price; after publication it is settled against the Eurostat reading. A finwire calculation, not a recommendation.",
+      "homepage": "https://finwire.pl/cena-zlomu",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Eurostat, Comext, zbiór ds-045409",
+          "path": "https://ec.europa.eu/eurostat/databrowser/product/view/ds-045409"
+        },
+        {
+          "title": "Bank Światowy, Commodity Price Data (The Pink Sheet), CC BY 4.0",
+          "path": "https://www.worldbank.org/en/research/commodity-markets"
+        },
+        {
+          "title": "NBP, tabela A kursów średnich walut",
+          "path": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period (month), format YYYY-MM"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value in PLN"
           },
           {
             "name": "method_version",
